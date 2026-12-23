@@ -30,9 +30,11 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 .hero h1{margin-top:28px;font-size:clamp(24px,7.8vw,84px);line-height:1.2;letter-spacing:-.01em}
 .hero-lead{margin-top:16px;font-size:clamp(16px,1.8vw,19px);font-weight:700}
 .stage{position:relative;background:var(--k)}
-.stage svg{display:block;width:100%;height:clamp(230px,34vw,440px)}
-.light{animation:on .7s .25s steps(3) both}
-@keyframes on{from{opacity:0}to{opacity:1}}
+.stage svg{display:block;width:100%;height:clamp(230px,19vw,330px)}
+.sway{transform-origin:50% 100%;transform-box:view-box;animation:sway 1.6s ease-in-out infinite alternate}
+.s2{animation-delay:-.12s}
+.s3{animation-delay:-.24s}
+@keyframes sway{from{transform:skewX(-4deg)}to{transform:skewX(4deg)}}
 .stage-cta{display:flex;justify-content:center;padding:0 var(--gut) 44px}
 
 /* コンセプト */
@@ -44,7 +46,7 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 /* こんな方に */
 .for{display:grid;gap:0;margin-top:40px;border-top:3px solid var(--k)}
 .for li{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;padding:24px 0;border-bottom:3px solid var(--k)}
-.for svg{width:44px;height:44px;margin-top:-4px}
+.for svg{width:44px;height:52px;margin-top:-6px;overflow:visible}
 .for p{margin-top:4px}
 
 /* 流れ */
@@ -106,7 +108,6 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 .last [data-apply]{display:flex;justify-content:center;width:100%}
 footer{max-width:300px;margin-inline:auto;padding:20px var(--gut) 44px}
 
-@media(max-width:699px){.bl{transform:translate(50px,-30px)}.br{transform:translate(-50px,-30px)}.fl{transform:translate(205px,55px)}.fr{transform:translate(-205px,55px)}}
 @media(min-width:800px){
   .nav{display:flex;gap:28px;justify-content:flex-end;max-width:1160px;margin-inline:auto;padding:20px var(--gut) 0}
   .nav a{color:inherit;font-weight:700;font-size:15px;text-decoration:none;padding:8px 0}
@@ -114,8 +115,7 @@ footer{max-width:300px;margin-inline:auto;padding:20px var(--gut) 44px}
   .hero-top{padding:0 var(--gut) 24px}
   .hero h1{margin-top:20px;font-size:clamp(52px,5vw,66px)}
   .hero-lead{margin-top:10px}
-  .stage svg{height:auto;width:min(100%,clamp(620px,52vw,900px));margin-inline:auto}
-  .stage-cta{margin-top:-12px;padding-bottom:36px}
+  .stage-cta{padding-bottom:32px}
   .concept,.split{display:grid;grid-template-columns:5fr 7fr;gap:64px}
   .for{grid-template-columns:1fr 1fr;column-gap:48px}
   .split .flow,.split .faq,.split .time,.split .rules{margin-top:0}
