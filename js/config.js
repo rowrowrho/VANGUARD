@@ -8,7 +8,7 @@ window.VANGUARD = {
   /* 出演応募フォームの「回答用」URL
      使えるのは https://forms.gle/… か https://docs.google.com/forms/d/e/…/viewform だけ
      編集用URLを入れても、サイトには出ず「公開準備中」のままになります */
-  formUrl: "",
+  formUrl: "https://docs.google.com/forms/d/e/1FAIpQLScPqACxZpLX0xm6qNAAPEPxzO2kRHs86nC26xskMIqD4m_BZg/viewform",
 
   /* 公式XのURL。空なら表示しない */
   xUrl: "",

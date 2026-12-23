@@ -23,7 +23,7 @@
     return "";
   })();
 
-  if (formUrl) $$("[data-apply]").forEach(n => n.replaceChildren(link(formUrl, "btn", "出演に応募する")));
+  $$("[data-apply]").forEach(n => n.replaceChildren(formUrl ? link(formUrl, "btn", "出演に応募する") : el("span", "btn btn-wait", "出演応募フォームは公開準備中です")));
   const x = parse(C.xUrl);
   if (x) $$("[data-x]").forEach(n => n.replaceChildren(link(x.href, "textlink", "公式X")));
 
