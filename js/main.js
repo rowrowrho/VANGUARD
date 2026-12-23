@@ -27,13 +27,6 @@
   const x = parse(C.xUrl);
   if (x) $$("[data-x]").forEach(n => n.replaceChildren(link(x.href, "textlink", "公式X")));
 
-  if (C.logo) $$("[data-logo]").forEach(n => {
-    const img = new Image();
-    img.alt = "VANGUARD";
-    img.onload = () => n.replaceChildren(img);
-    img.src = (document.body.dataset.root || "") + C.logo;
-  });
-
   // 公演情報
   const d = new Date();
   const today = [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(v => String(v).padStart(2, "0")).join("-");

@@ -1,4 +1,4 @@
-:root{color-scheme:light;--k:#000;--w:#fff;--y:#ffd800;--r:#e60026;--b:#0057d9;--gut:clamp(20px,5vw,64px)}
+:root{color-scheme:light;--k:#0b0b10;--w:#fff;--y:#ffe000;--r:#ff2a2a;--r2:#d41c1c;--b:#1f5bff;--gut:clamp(20px,5vw,64px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--w);color:var(--k);font:500 16px/1.8 "Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Noto Sans CJK JP","Noto Sans JP",Meiryo,sans-serif;overflow-x:clip;word-break:auto-phrase;overflow-wrap:anywhere}
@@ -25,10 +25,8 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 /* ファーストビュー */
 .nav{display:none}
 .hero-top{max-width:1160px;margin-inline:auto;padding:28px var(--gut) 32px}
-.logo{height:clamp(130px,26vw,250px);display:flex}
-.logo img{max-width:100%;max-height:100%;object-fit:contain;object-position:left center}
-.logo:not(:has(img)){height:auto}
-.logo-text{font-size:22px;font-weight:900;line-height:1.4}
+.logo{display:block;max-width:480px}
+.logo img,footer img{display:block;width:100%;height:auto}
 .hero h1{margin-top:28px;font-size:clamp(24px,7.8vw,84px);line-height:1.2;letter-spacing:-.01em}
 .hero-lead{margin-top:16px;font-size:clamp(16px,1.8vw,19px);font-weight:700}
 .stage{position:relative;background:var(--k)}
@@ -64,7 +62,7 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 .flow li:last-child{padding-bottom:0}
 .flow li:last-child::before{display:none}
 .flow .n{position:absolute;left:0;top:0;width:48px;height:48px;display:grid;place-content:center;background:var(--k);color:var(--w);font-size:22px;font-weight:900;line-height:1}
-.flow li:last-child .n{background:var(--r)}
+.flow li:last-child .n{background:var(--r2)}
 .flow h3{padding-top:8px}
 .flow p{margin-top:4px;max-width:34em}
 
@@ -74,7 +72,7 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 .events{display:grid;gap:24px;margin-top:40px}
 .event{background:var(--w);color:var(--k);padding:clamp(24px,4vw,44px)}
 .event-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
-.event-status{background:var(--r);color:var(--w);font-weight:700;font-size:15px;line-height:1.4;padding:4px 12px}
+.event-status{background:var(--r2);color:var(--w);font-weight:700;font-size:15px;line-height:1.4;padding:4px 12px}
 .event-when{font-size:clamp(25px,6.6vw,68px);font-weight:900;line-height:1.25;margin-top:12px}
 .event-note{margin-top:12px}
 .event dl{margin-top:20px;border-top:2px solid var(--k)}
@@ -94,7 +92,7 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 
 /* 注意事項ページ */
 .g-top{display:grid;gap:24px;padding-top:28px;padding-bottom:clamp(36px,6vw,64px)}
-.g-top .logo:has(img){height:90px}
+.g-top .logo{width:min(70%,280px)}
 .g-top h1{font-size:clamp(28px,5.6vw,56px);line-height:1.25}
 .time{margin-top:40px;border-left:10px solid var(--y)}
 .time li{position:relative;display:grid;grid-template-columns:7.5em 1fr;gap:16px;padding:0 0 16px 22px;min-height:calc(var(--m)*1.5px + 34px)}
@@ -113,7 +111,7 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 .last h2{line-height:1.3}
 .last .btn{min-width:min(100%,340px)}
 .last [data-apply]{display:flex;justify-content:center;width:100%}
-footer{padding:20px var(--gut) 36px;text-align:center;font-size:14px}
+footer{max-width:300px;margin-inline:auto;padding:20px var(--gut) 44px}
 
 @media(max-width:699px){.bl{transform:translate(50px,-30px)}.br{transform:translate(-50px,-30px)}.fl{transform:translate(205px,55px)}.fr{transform:translate(-205px,55px)}}
 @media(min-width:800px){
@@ -121,7 +119,6 @@ footer{padding:20px var(--gut) 36px;text-align:center;font-size:14px}
   .nav a{color:inherit;font-weight:700;font-size:15px;text-decoration:none;padding:8px 0}
   .nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}
   .hero-top{padding:0 var(--gut) 24px}
-  .logo:has(img){height:150px}
   .hero h1{margin-top:20px;font-size:clamp(52px,5vw,66px)}
   .hero-lead{margin-top:10px}
   .stage svg{height:auto;width:min(100%,clamp(620px,52vw,900px));margin-inline:auto}

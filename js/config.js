@@ -5,10 +5,6 @@
    ============================================================ */
 window.VANGUARD = {
 
-  /* ロゴ画像。assets フォルダに画像を入れて、ファイル名を書く
-     例： logo: "assets/logo.png" */
-  logo: "",
-
   /* 出演応募フォームの「回答用」URL
      使えるのは https://forms.gle/… か https://docs.google.com/forms/d/e/…/viewform だけ
      編集用URLを入れても、サイトには出ず「公開準備中」のままになります */
