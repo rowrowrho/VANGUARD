@@ -5,7 +5,7 @@ GitHub Pages でそのまま動く、独立したLPです。
 ## 更新するとき
 `js/config.js` だけを書きかえます。
 
-- ロゴ：`assets/logo.webp`（白背景用）と `assets/logo-dark.webp`（黒背景用）。差しかえるときは同じ名前で上書き
+- ロゴ：`assets/logo-v11.webp`（白背景用）と `assets/logo-v11-dark.webp`（黒背景用）。差しかえるときは同じ名前で上書き
 - 応募フォーム：`formUrl` に回答用URLを入れる
 - 公演：`events` に1件ずつ足す。未定の項目は空のまま
 
