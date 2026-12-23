@@ -47,14 +47,6 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 .for svg{width:44px;height:44px;margin-top:-4px}
 .for p{margin-top:4px}
 
-/* 特徴 */
-.feat{display:grid;gap:40px;margin-top:48px}
-.feat .fig{font-size:clamp(56px,8.4vw,92px);font-weight:900;line-height:1;letter-spacing:-.03em;color:var(--y);white-space:nowrap}
-.feat .fig small{font-size:.42em;letter-spacing:0;margin-left:.1em}
-.feat .fig.word{font-size:clamp(38px,4.6vw,52px);line-height:1.5;letter-spacing:0}
-.feat h3{margin-top:12px}
-.feat p.d{margin-top:4px}
-
 /* 流れ */
 .flow{margin-top:48px;position:relative}
 .flow li{position:relative;padding:0 0 40px 72px}
@@ -63,6 +55,8 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 .flow li:last-child::before{display:none}
 .flow .n{position:absolute;left:0;top:0;width:48px;height:48px;display:grid;place-content:center;background:var(--k);color:var(--w);font-size:22px;font-weight:900;line-height:1}
 .flow li:last-child .n{background:var(--r2)}
+.black .flow .n{background:var(--w);color:var(--k)}
+.black .flow li:last-child .n{background:var(--r2);color:var(--w)}
 .flow h3{padding-top:8px}
 .flow p{margin-top:4px;max-width:34em}
 
@@ -95,12 +89,11 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 .g-top .logo{width:min(70%,280px)}
 .g-top h1{font-size:clamp(28px,5.6vw,56px);line-height:1.25}
 .time{margin-top:40px;border-left:10px solid var(--y)}
-.time li{position:relative;display:grid;grid-template-columns:7.5em 1fr;gap:16px;padding:0 0 16px 22px;min-height:calc(var(--m)*1.5px + 34px)}
+.time li{position:relative;padding:0 0 22px 28px}
+.time li:last-child{padding-bottom:0}
 .time li::before{content:"";position:absolute;left:-10px;top:12px;width:22px;height:6px;background:var(--w)}
-.time .t{font-weight:700;white-space:nowrap}
 .time b{font-size:18px;font-weight:900}
 .time span{display:block;font-size:15px;line-height:1.6}
-.time .main b{color:var(--y);font-size:26px;line-height:1.3}
 .rules{margin-top:40px}
 .rules>div{padding:22px 0;border-top:3px solid var(--k)}
 .rules>div:last-child{border-bottom:3px solid var(--k)}
@@ -125,10 +118,6 @@ footer{max-width:300px;margin-inline:auto;padding:20px var(--gut) 44px}
   .stage-cta{margin-top:-12px;padding-bottom:36px}
   .concept,.split{display:grid;grid-template-columns:5fr 7fr;gap:64px}
   .for{grid-template-columns:1fr 1fr;column-gap:48px}
-  .feat{grid-template-columns:repeat(4,auto);justify-content:space-between;gap:32px}
-  .feat li{max-width:15em}
-  .feat .fig{height:92px;display:flex;align-items:flex-end}
-  .feat .fig.word{height:92px;line-height:1.2}
   .split .flow,.split .faq,.split .time,.split .rules{margin-top:0}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

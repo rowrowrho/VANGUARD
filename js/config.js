@@ -33,7 +33,7 @@ window.VANGUARD = {
   events: [
     {
       title: "初回公演",
-      when: "2027年3月頃",
+      when: "",
       date: "",
       status: "開催予定",
       venue: "",
