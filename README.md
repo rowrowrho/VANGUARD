@@ -12,7 +12,7 @@ GitHub Pages でそのまま動く、独立したLPです。
 空の項目はサイトに表示されません。日付が過ぎた公演は「これまでの公演」に移ります。
 このリポジトリは誰でも見られるので、編集用URLや未発表の情報はどこにも書かないでください。
 
-注意事項は `guide/index.html` にあります。
+注意事項は `guide/index.html` にあります。出演希望者向けなので、トップページからはリンクしません（URLは応募フォームで案内）。
 
 ## 公開するとき
-`index.html` と `guide/index.html` の `<meta name="robots" content="noindex">` を消します（下書きの間、検索に出さないための行です）。
+`index.html` の `<meta name="robots" content="noindex">` を消します（下書きの間、検索に出さないための行です）。`guide/index.html` のほうは消しません。

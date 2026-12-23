@@ -62,8 +62,6 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 .flow h3{padding-top:8px}
 .flow p{margin-top:4px;max-width:34em}
 
-.more{margin-top:12px}
-
 /* 開催予定 */
 .events{display:grid;gap:24px;margin-top:40px}
 .event{background:var(--w);color:var(--k);padding:clamp(24px,4vw,44px)}
