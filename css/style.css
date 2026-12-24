@@ -114,7 +114,17 @@ h3{font-size:clamp(20px,2.4vw,24px);line-height:1.45}
 .last h2::before{width:92px;margin-inline:auto;border-radius:0;box-shadow:none;background:linear-gradient(90deg,var(--r) 20px,transparent 0 36px,var(--y) 0 56px,transparent 0 72px,var(--b) 0)}
 .last .btn{min-width:min(100%,340px)}
 .last [data-apply]{display:flex;justify-content:center;width:100%}
-footer{max-width:300px;margin-inline:auto;padding:20px var(--gut) 44px}
+/* ボイトレの案内 */
+.voice{display:grid;gap:32px;padding-block:clamp(56px,7vw,88px)}
+.voice h2{font-size:clamp(25px,3.2vw,36px);line-height:1.35}
+.voice h2+p{margin-top:18px}
+.voice p+p{margin-top:.6em}
+.btn-sub::before{background:none;border:3px solid var(--k)}
+.btn-sub:hover{color:var(--w)}
+.btn-sub:hover::before{background:var(--k)}
+.voice-note{margin-top:14px;max-width:400px;font-size:14px;text-align:center}
+
+footer{max-width:300px;margin-inline:auto;padding:44px var(--gut)}
 
 @media(min-width:800px){
   .nav{display:flex;gap:28px;justify-content:flex-end;max-width:1160px;margin-inline:auto;padding:20px var(--gut) 0}
@@ -129,6 +139,7 @@ footer{max-width:300px;margin-inline:auto;padding:20px var(--gut) 44px}
   .hero-cta{display:block;flex:0 0 320px}
   .sticks{display:none}
   .stage-cta{display:none}
+  .voice{grid-template-columns:1fr 340px;gap:64px;align-items:center}
   .concept,.split{display:grid;grid-template-columns:5fr 7fr;gap:64px}
   .for{grid-template-columns:1fr 1fr;column-gap:48px}
   .split .flow,.split .faq,.split .time,.split .rules{margin-top:0}
