@@ -34,14 +34,14 @@ window.VANGUARD = {
     {
       title: "初回公演",
       when: "",
-      date: "",
+      date: "2027-03-07",
       status: "開催予定",
       venue: "",
       time: "",
       price: "",
       performers: [],
       ticketUrl: "",
-      note: "日付・会場・料金は、決まりしだいこのページでお知らせします。"
+      note: "会場・時間・料金は、決まりしだいこのページでお知らせします。"
     }
   ]
 };
